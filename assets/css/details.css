@@ -1,0 +1,138 @@
+.detail-page {
+    position: relative;
+    padding: 1rem;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.back-link {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.2rem;
+    z-index: 10;
+}
+
+.header-detail {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.header-detail .name {
+    font-size: 2rem;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.header-detail .number {
+    font-size: 1.5rem;
+    opacity: 0.5;
+}
+
+.types-detail {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.type-detail {
+    padding: 0.25rem 0.5rem;
+    border-radius: 1rem;
+    background-color: rgba(255, 255, 255, 0.2);
+    font-size: 0.8rem;
+    text-transform: capitalize;
+}
+
+.pokemon-image-detail {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 1rem;
+    z-index: 1;
+}
+
+.card-details {
+    background-color: #fff;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    color: #000;
+    margin-top: -30px;
+    z-index: 2;
+}
+
+.card-details .tabs {
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 1rem;
+}
+
+.card-details .tabs .tab {
+    padding: 0.5rem;
+    cursor: pointer;
+    font-weight: bold;
+    color: #6c79db;
+    border-bottom: 2px solid transparent;
+    transition: border-bottom 0.3s;
+}
+
+.card-details .tabs .tab.active {
+    border-bottom: 2px solid #6c79db;
+}
+
+.tab-content {
+    padding-top: 1rem;
+}
+
+.tab-content h3 {
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+.tab-content ul {
+    list-style: none;
+    padding: 0;
+}
+
+.tab-content li {
+    margin-bottom: 0.5rem;
+}
+
+.tab-content.hidden {
+    display: none;
+}
+
+.stat-bar {
+    width: 100%;
+    height: 8px;
+    background-color: #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.stat-fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.5s ease-in-out;
+}
+
+.moves-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.moves-list li {
+    background-color: #eee;
+    padding: 0.25rem 0.5rem;
+    border-radius: 1rem;
+    font-size: 0.8rem;
+    color: #333;
+}
